@@ -1,7 +1,601 @@
 {
   "schema_version": "1.0.0",
-  "fetched_at": "2026-12-21T14:57:06.428Z",
+  "fetched_at": "2026-12-21T22:31:32.465Z",
   "materials": [
+    {
+      "material_id": "mfm-beaab2b99281b23c",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925042.html",
+      "title": "Ужо сёньня: гадавіна перамогі рэвалюцыі ў Румыніі",
+      "published_at": "2026-12-21T21:01:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-2999f7c38035befc",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709683/",
+      "title": "Удары по НПЗ вынудили Россию сократить добычу нефти до 23-летнего минимума",
+      "published_at": "2026-12-21T20:52:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-4dbea882bad7effc",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709723/",
+      "title": "Атлантические циклоны продлят оттепель в Беларуси",
+      "published_at": "2026-12-21T20:39:15.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-9dca58ee1b139cc1",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709722/",
+      "title": "«Операция по освобождению Крыма начнется буквально завтра»",
+      "published_at": "2026-12-21T20:23:05.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-8d12a151e6b363dc",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709721/",
+      "title": "Космический корабль Crew Dragon вернулся на МКС",
+      "published_at": "2026-12-21T20:16:37.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-a4d5355193d641ed",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709647/",
+      "title": "«Вивальди: Реприза»: ВСУ деоккупировали еще около 100 кв. км на Лиманском направлении",
+      "published_at": "2026-12-21T20:07:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-914f24d9fe9eb7ed",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709720/",
+      "title": "Алиев проигнорировал саммит лидеров СНГ",
+      "published_at": "2026-12-21T20:02:36.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-5f430ac6ba2d649b",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709719/",
+      "title": "Чешский бизнесмен перечислил около 410 тысяч евро Украине",
+      "published_at": "2026-12-21T19:52:01.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-3e0cce5c7c4e6e89",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/s-kakim-liczom-lukashenko-sidel-ryadom-s-pashinyanom-kotorogo-on-nedav/218659/",
+      "title": "С каким лицом Лукашенко сидел рядом с Пашиняном, которого он недавно обвинил в фальсификации выборов",
+      "published_at": "2026-12-21T19:42:41.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-e2a34c11ae75397a",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925267.html",
+      "title": "Ува ўкраінскім палоне — некалькі дзясяткаў расейцаў, якія здаліся паўторна",
+      "published_at": "2026-12-21T19:41:26.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-8265accecf122f57",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709718/",
+      "title": "«На табло горит 95-й бензин, а его нет»",
+      "published_at": "2026-12-21T19:35:37.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-d89612151cb53127",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709717/",
+      "title": "Bloomberg назвал богатейшие семьи мира в 2026 году",
+      "published_at": "2026-12-21T19:24:59.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-13d9cffd02b1f716",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709716/",
+      "title": "МВД Польши хочет ужесточить правила получения польского гражданства",
+      "published_at": "2026-12-21T19:16:18.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-5054692c524f641f",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709715/",
+      "title": "Россияне устремились в «нищемаркеты» в поисках дешевой еды",
+      "published_at": "2026-12-21T19:10:20.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-bc55e766d395a6f3",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709671/",
+      "title": "Республиканцы готовятся к жизни без Трампа",
+      "published_at": "2026-12-21T19:06:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-e44df9fccfaaa844",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/kto-i-pochemu-zaglushil-temu-volodarki-v-gossmi/218657/",
+      "title": "Кто и почему «заглушил» тему Володарки в госСМИ",
+      "published_at": "2026-12-21T19:04:22.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ce9f9b33f88e28ab",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709714/",
+      "title": "Минское «Динамо» разгромило уфимский «Салават Юлаев»",
+      "published_at": "2026-12-21T19:03:08.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-f364cfc7649c73ab",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709713/",
+      "title": "Зеленский согласовал новые «дальнобойные санкции» против России",
+      "published_at": "2026-12-21T18:49:33.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-4ba8a3f898984bc1",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709712/",
+      "title": "ВОЗ начала расследование необъяснимого распространения опасного вируса в Китае",
+      "published_at": "2026-12-21T18:40:57.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ddd111fc513394b4",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709711/",
+      "title": "Криптомиллиардер запланировал запуск первой частной станции в космос",
+      "published_at": "2026-12-21T18:28:01.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-5f6f61dacaae52ab",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709710/",
+      "title": "Российские военные застряли в грязи и бросили бронетехнику на Ореховском направлении",
+      "published_at": "2026-12-21T18:23:25.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-c726b2ddfb296bc4",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709709/",
+      "title": "В Бресте будут бесплатно раздавать живые новогодние елки",
+      "published_at": "2026-12-21T18:14:11.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-c872da8c9bf83b77",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925250.html",
+      "title": "Расея ўдарыла па Ўкраіне: у Славянску загінулі камунальнікі, у Запарожжы ахвяры і збоі мабільнай сувязі",
+      "published_at": "2026-12-21T18:12:46.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-12e248777d986747",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709708/",
+      "title": "Стало известно, кого украинцы хотят видеть следующим президентом",
+      "published_at": "2026-12-21T18:10:26.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-f2544dcfdfbe3713",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709707/",
+      "title": "ЕС выделил Польше €670 млн для снижения тарифов на электроэнергию",
+      "published_at": "2026-12-21T17:55:17.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-4e09c13b613921ed",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/obshchestvo/v-dvukh-rayonakh-gomelya-23-dekabrya-vremenno-otklyuchat-teplosnabzhenie-i-goryachuyu-vodu-publikuem-1658184/",
+      "title": "В двух районах Гомеля 23 декабря временно отключат теплоснабжение и горячую воду. Публикуем списки адресов",
+      "published_at": "2026-12-21T17:51:18.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-8c3fb2e70b08018d",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709652/",
+      "title": "Украина построила копию Крымского моста и отрабатывала на ней удары",
+      "published_at": "2026-12-21T17:49:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-9ac8286a2ebbc5c5",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709706/",
+      "title": "Директором сразу нескольких фирм в Минске оказался бездомный",
+      "published_at": "2026-12-21T17:47:59.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-6abfeef4466bd7f6",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709705/",
+      "title": "Марин Ле Пен: Война должна прекратиться на наилучших условиях для Украины",
+      "published_at": "2026-12-21T17:42:27.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-9787f9562e6d2cff",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709704/",
+      "title": "The Economist назвал неожиданно лучшую экономику 2026 года",
+      "published_at": "2026-12-21T17:32:11.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ec85ae3447709f87",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/obshchestvo/na-zasedanii-prezidiuma-oblastnogo-soveta-deputatov-utverdili-povestku-21-y-sessii-i-rassmotreli-pro-1658209/",
+      "title": "На заседании президиума областного Совета депутатов утвердили повестку 21-й сессии и рассмотрели проект бюджета на 2027 год",
+      "published_at": "2026-12-21T17:26:33.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-0d1c5f1ee1fd893c",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709703/",
+      "title": "Премьер Литвы призвал лучше бороться с контрабандой сигарет из Беларуси",
+      "published_at": "2026-12-21T17:25:25.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-6f6dd48dddde09c6",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/avto/bolee-1-500-narusheniy-pdd-vyyavili-sotrudniki-gai-za-vykhodnye-dni-1658194/",
+      "title": "Более 1 500 нарушений ПДД выявили сотрудники ГАИ за выходные дни",
+      "published_at": "2026-12-21T17:24:16.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-3743aaead3e50d17",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/eks-palitvyaznya-uladzimira-labkovicha-abvescili-pravaabaronczam-goda-/218655/",
+      "title": "Уладзіміра Лабковіча абвесцілі праваабаронцам года. У намінацыі «Салідарнасць года» — узнагароджаны палітвязень Вацлаў Арэшка",
+      "published_at": "2026-12-21T17:21:52.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ae2b7f5cb9e9f4b4",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709702/",
+      "title": "Железнодорожная часть Крымского моста выведена из строя",
+      "published_at": "2026-12-21T17:19:07.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-659bae608d05018c",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709656/",
+      "title": "В Краснодарском крае уже вторые сутки стоят поезда, направлявшиеся в Крым",
+      "published_at": "2026-12-21T17:14:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-bb584739cddef060",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709701/",
+      "title": "Моуринью неожиданно объяснил отставание «Реала» от «Барселоны»",
+      "published_at": "2026-12-21T17:03:12.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-a1a9ce6736f82a3d",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/vojna-21-dekabrya-strashno-tebya-kazhdyj-den-xotyat-ubit-putin-igraet-/218619/",
+      "title": "Война, 21 декабря. Удар по центру Жмеринки – есть погибший, ранены дети. Насколько упала нефтедобыча в РФ",
+      "published_at": "2026-12-21T17:00:35.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-620f442671cecbf3",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/obshchestvo/21-dekabrya-svet-otklyuchat-v-13-rayonakh-gomelskoy-oblasti-i-gomele-proverte-svoy-adres-v-spiske--1658188/",
+      "title": "22 декабря свет отключат в 8 районах Гомельской области и Гомеле. Проверьте свой адрес в списке",
+      "published_at": "2026-12-21T17:00:15.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-fc983e3ab37b51f0",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709688/",
+      "title": "Атака на Ильский НПЗ: уничтожены два резервуара с топливом",
+      "published_at": "2026-12-21T16:55:00.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-22929d93b1ca5668",
+      "source_id": "src-charter97",
+      "source_name": "Charter97",
+      "source_url": "https://charter97.org/ru/news/2026/12/21/709700/",
+      "title": "Промежуточного варианта не бывает",
+      "published_at": "2026-12-21T16:50:08.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-7936abe051d2cf21",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925211.html",
+      "title": "Створаны сайт пра беларускую арабіцу. Пісьму можна й павучыцца",
+      "published_at": "2026-12-21T16:36:02.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-0bb93cba762a28f1",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/ruselik-admaulyaczcza-ad-narmalnasci-u-svaim-zhyczci-ne-vypadae-aniyak/218653/",
+      "title": "Руселік: «Адмаўляцца ад нармальнасьці ў сваім жыцьці не выпадае аніяк»",
+      "published_at": "2026-12-21T16:34:31.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-43403c0102b5799c",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/obshchestvo/bolee-243-tysyach-inostrantsev-posetili-belarus-bez-viz-s-yanvarya-1658157/",
+      "title": "Более 243 тысяч иностранцев посетили Беларусь без виз с января",
+      "published_at": "2026-12-21T16:30:50.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ee12b3aeb1704bfa",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/ryzhchenko-patriotami-lyudi-stanovyatsya-kak-raz-togda-kogda-oni-zhivu/218651/",
+      "title": "Рыжиченко: «Патриотами люди становятся как раз тогда, когда они живут в стране, где хотят жить и рожать детей»",
+      "published_at": "2026-12-21T16:19:37.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-029e94bc3e5d0392",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/novosti-belarusi/lukashenko-pribyl-na-neformalnuyu-vstrechu-liderov-stran-sodruzhestva-1658208/",
+      "title": "Лукашенко прибыл на неформальную встречу лидеров стран Содружества",
+      "published_at": "2026-12-21T16:15:02.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-3badee6181c3e73b",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/zdorove/na-baze-sanatoriya-izumrudnyy-proshlo-zasedanie-soveta-rektorov-uchrezhdeniy-vysshego-obrazovaniya-g-1658205/",
+      "title": "На базе санатория «Изумрудный» прошло заседание Совета ректоров учреждений высшего образования Гомельщины",
+      "published_at": "2026-12-21T16:10:00.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-8eb19e8bd40a6869",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925194.html",
+      "title": "У Вільні абвясьцілі сёлетніх ляўрэатаў беларускай праваабарончай прэміі",
+      "published_at": "2026-12-21T16:08:04.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-bc9b555b6dbe797a",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/obshchestvo/v-gomele-podgotovili-ploshchadki-dlya-kataniya-na-lyzhakh-i-konkakh-1658190/",
+      "title": "В Гомеле подготовили площадки для катания на лыжах и коньках",
+      "published_at": "2026-12-21T16:02:35.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-457cc1c7c40ed69f",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/sdelal-usloviya-zhizni-v-strane-polnye-straxa-i-neopredelennosti-pri-k/218649/",
+      "title": "«Сделал условия жизни в стране, полные страха и неопределенности, при которых боятся рожать»",
+      "published_at": "2026-12-21T15:44:51.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-993e01d2f8ba9ca0",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925182.html",
+      "title": "Улады прадаюць з аўкцыёну маёмасьць журналіста Алеся Кіркевіча",
+      "published_at": "2026-12-21T15:41:30.000Z",
+      "feed_scope": "all_news",
+      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-2d4a5897542888df",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/chp-i-kriminal/v-gomele-spasateli-vyruchili-zhenshchinu-kotoraya-ne-mogla-snyat-koltso-1658180/",
+      "title": "В Гомеле спасатели выручили женщину, которая не могла снять кольцо",
+      "published_at": "2026-12-21T15:36:06.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-b89f4aaf071aa50e",
+      "source_id": "src-radio-svaboda",
+      "source_name": "Radio Svaboda",
+      "source_url": "https://www.svaboda.org/a/33925097.html",
+      "title": "Маці просіць Лукашэнку вызваліць сына. Новыя ахвяры «Валадаркі». Новы лімузін Лукашэнкі. Відэанавіны 21 сьнежня",
+      "published_at": "2026-12-21T15:30:00.000Z",
+      "feed_scope": "political_prisoners",
+      "endpoint_url": "https://www.svaboda.org/api/zomvmql-vomx-tpep-umq",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-ddff968148a2a170",
+      "source_id": "src-gomel-pravda",
+      "source_name": "Gomelskaya Pravda",
+      "source_url": "https://gp.by/novosti/chp-i-kriminal/za-nedelyu-zhiteli-gomelskoy-oblasti-pereveli-moshennikam-bolee-75-tysyach-rubley-1658162/",
+      "title": "За неделю жители Гомельской области перевели мошенникам более 75 тысяч рублей",
+      "published_at": "2026-12-21T15:10:06.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gp.by/feed/",
+      "metadata_only": true
+    },
     {
       "material_id": "mfm-5d3f97e571a43df7",
       "source_id": "src-gomel-pravda",
@@ -11,17 +605,6 @@
       "published_at": "2026-12-21T14:52:00.000Z",
       "feed_scope": "general",
       "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-2d05dff13f956713",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709686/",
-      "title": "Судный январь",
-      "published_at": "2026-12-21T14:50:33.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -36,17 +619,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-ed6a4770b319a98c",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709685/",
-      "title": "Роботы могут изменить мир быстрее, чем мы думаем",
-      "published_at": "2026-12-21T14:47:20.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-63d79ed0555dee24",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -55,17 +627,6 @@
       "published_at": "2026-12-21T14:31:45.000Z",
       "feed_scope": "all_news",
       "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-851cb21b91836bb7",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709684/",
-      "title": "Сибига: Украина рассчитывает получить ракеты для Patriot до конца года",
-      "published_at": "2026-12-21T14:27:08.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -80,6 +641,17 @@
       "metadata_only": true
     },
     {
+      "material_id": "mfm-1b648eef49e883e6",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/kopytko-soglasno-ustoyavshejsya-rossijskoj-tradicii-chtoby-dostroit-te/218647/",
+      "title": "Копытько: «Согласно устоявшейся российской традиции, чтобы достроить театр, Путин предварительно завозит ядерное оружие и грозит лупануть им по Европе»",
+      "published_at": "2026-12-21T14:21:04.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
       "material_id": "mfm-2ea673a3aaea5236",
       "source_id": "src-gomel-pravda",
       "source_name": "Gomelskaya Pravda",
@@ -88,28 +660,6 @@
       "published_at": "2026-12-21T14:17:10.000Z",
       "feed_scope": "general",
       "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-2999f7c38035befc",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709683/",
-      "title": "Добыча нефти в России упала на 1,5 млн баррелей ниже квоты ОПЕК+",
-      "published_at": "2026-12-21T14:12:04.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-967c09e48bb6a26c",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709682/",
-      "title": "Минчане предложили альтернативу «Бульбику»",
-      "published_at": "2026-12-21T14:10:13.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -124,39 +674,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-7375ca0bcd0b75bc",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709681/",
-      "title": "ВСУ освободили населенные пункты в Луганской и Донецкой областях",
-      "published_at": "2026-12-21T14:00:48.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-f0b36a1731645164",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709680/",
-      "title": "Фанаты «Дюны» смогут купить настоящий фрагмент кожи песчаного червя",
-      "published_at": "2026-12-21T13:46:25.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-e3652a59e5fe470c",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709679/",
-      "title": "«Людей – миллион, работы нет»",
-      "published_at": "2026-12-21T13:43:17.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-1a835fb8b90dc529",
       "source_id": "src-gomel-pravda",
       "source_name": "Gomelskaya Pravda",
@@ -165,17 +682,6 @@
       "published_at": "2026-12-21T13:40:38.000Z",
       "feed_scope": "general",
       "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-21c64499a82584dd",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709678/",
-      "title": "Кит Келлог: Украина вступает в зиму, занимая самую сильную позицию с 2023 года",
-      "published_at": "2026-12-21T13:27:52.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -190,39 +696,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-15f5e96ad1967c61",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709677/",
-      "title": "В чем Джонсон был прав насчет Путина?",
-      "published_at": "2026-12-21T13:13:24.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-a826801cceaad532",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709676/",
-      "title": "Минчанка: Цирк на рынке труда наблюдаю уже почти год",
-      "published_at": "2026-12-21T13:11:17.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-4d984e1c33283904",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709675/",
-      "title": "Дональд Туск показал, как готовит рождественское блюдо",
-      "published_at": "2026-12-21T12:59:03.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-9a97a06aba23d040",
       "source_id": "src-gomel-pravda",
       "source_name": "Gomelskaya Pravda",
@@ -234,47 +707,25 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-9afc98549e537a4e",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709665/",
-      "title": "В Сербии арестовали соратника Вучича — бывшего премьера",
-      "published_at": "2026-12-21T12:50:19.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "material_id": "mfm-d9900d5c26b2fafd",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/polsha-vozobnovit-propusk-gruzovikov-i-avtobusov-cherez-kuzniczu-belos/218645/",
+      "title": "Польша возобновит пропуск грузовиков и автобусов через Кузницу Белостоцкую на границе с Беларусью",
+      "published_at": "2026-12-21T12:44:44.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
-      "material_id": "mfm-d9f88ede2382a354",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709674/",
-      "title": "ВСУ отрезают Крым",
-      "published_at": "2026-12-21T12:49:35.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-123c952740a995ee",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709673/",
-      "title": "«От нашего дома остался только адрес и ключи»",
-      "published_at": "2026-12-21T12:40:29.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-ce4c3e116c6193fc",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709672/",
-      "title": "Белоруска семь месяцев откладывала монеты в банку",
-      "published_at": "2026-12-21T12:33:19.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
+      "material_id": "mfm-ffe50734bdbc1230",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/olga-pauk-v-belarusi-lososya-mogla-pozvolit-tolko-po-prazdnikam-zdes-e/218643/",
+      "title": "Ольга Паук: В Беларуси лосося могла позволить только по праздникам. Здесь это мой стандартный рацион",
+      "published_at": "2026-12-21T12:40:20.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -286,39 +737,6 @@
       "published_at": "2026-12-21T12:32:00.000Z",
       "feed_scope": "general",
       "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-bc55e766d395a6f3",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709671/",
-      "title": "Республиканцы готовятся к жизни без Трампа",
-      "published_at": "2026-12-21T12:18:35.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-48d0bb80f081cce6",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709670/",
-      "title": "Польша открывает КПП «Кузница»",
-      "published_at": "2026-12-21T12:15:00.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-f978aa79ca2e1d7e",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709669/",
-      "title": "Россию накрывает новая волна коммунальных аварий",
-      "published_at": "2026-12-21T12:09:19.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -344,17 +762,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-51f2c1dac7967816",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709668/",
-      "title": "Ученые назвали одно воспоминание, которое выдает счастливое детство",
-      "published_at": "2026-12-21T11:57:46.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-e54411373ac8817f",
       "source_id": "src-gomel-pravda",
       "source_name": "Gomelskaya Pravda",
@@ -363,39 +770,6 @@
       "published_at": "2026-12-21T11:45:00.000Z",
       "feed_scope": "general",
       "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-b95ec3612d987f41",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709649/",
-      "title": "Украина подорвала российский поезд из 70 вагонов",
-      "published_at": "2026-12-21T11:44:38.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-7c41687b1a801abc",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709666/",
-      "title": "Назначен новый начальник Академии МВД",
-      "published_at": "2026-12-21T11:38:20.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-8a4871dd5e658337",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709635/",
-      "title": "Республиканцы нашли альтернативу Вэнсу",
-      "published_at": "2026-12-21T11:30:14.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -410,17 +784,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-ed2abc69d690a050",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709664/",
-      "title": "Киев перетягивает Словакию на свою сторону",
-      "published_at": "2026-12-21T11:19:23.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-2f3b62fbc30ccb13",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -429,17 +792,6 @@
       "published_at": "2026-12-21T11:17:11.000Z",
       "feed_scope": "all_news",
       "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-615f1947143d7e89",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709663/",
-      "title": "Путин повторил заявление из 2022 года",
-      "published_at": "2026-12-21T11:13:31.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
       "metadata_only": true
     },
     {
@@ -465,91 +817,14 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-7f8bfbc82fdec934",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709662/",
-      "title": "ЖКХ Бреста опубликовало фотографии с признаками фотошопа и стало мемом",
-      "published_at": "2026-12-21T10:58:25.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-91199b2b7d5d22f6",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709627/",
-      "title": "«Это вся моя зарплата!»",
-      "published_at": "2026-12-21T10:56:49.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-8c3fb2e70b08018d",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709652/",
-      "title": "Украина построила копию Крымского моста и отрабатывала на ней удары",
-      "published_at": "2026-12-21T10:42:40.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-47ff1cc66ed172ed",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/obshchestvo/v-tsentre-vnimaniya-na-zasedanii-oblispolkoma-realizatsiya-molodezhnoy-politiki-v-gomelskoy-oblasti-1658167/",
-      "title": "В центре внимания на заседании облисполкома - реализация молодежной политики в Гомельской области",
-      "published_at": "2026-12-21T10:41:00.000Z",
+      "material_id": "mfm-fcf7c1c6a02007ec",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/u-autaparku-lukashenki-zyaviusya-novy-limuzin-rasejski-aurus/218641/",
+      "title": "У аўтапарку Лукашэнкі зьявіўся новы лімузін — расейскі Aurus",
+      "published_at": "2026-12-21T10:26:01.000Z",
       "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-cea3c1d547670186",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709661/",
-      "title": "В США нашли рыб, способных прожить до 130 лет",
-      "published_at": "2026-12-21T10:39:33.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-08dd20f95c9ef3d6",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/novosti-belarusi/lukashenko-v-razvitie-kadrovykh-resheniy-vns-osvobodil-ot-prezhnikh-dolzhnostey-olgu-chupris-i-sem-s-1658173/",
-      "title": "Лукашенко в развитие кадровых решений ВНС освободил от прежних должностей Ольгу Чуприс и семь судей",
-      "published_at": "2026-12-21T10:37:05.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-ca07164ac360a6b0",
-      "source_id": "src-charter97",
-      "source_name": "Charter97",
-      "source_url": "https://charter97.org/ru/news/2026/12/21/709660/",
-      "title": "Польские спецслужбы сорвали российскую диверсию в Гданьске",
-      "published_at": "2026-12-21T10:30:54.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://charter97.org/ru/rss/all/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-f9db19a4495815d5",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/zdorove/vrach-iz-gomelya-rasskazal-kakie-rybnye-konservy-vybrat-k-stolu-1658169/",
-      "title": "Врач из Гомеля рассказал, какие рыбные консервы выбрать к столу",
-      "published_at": "2026-12-21T10:26:00.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -564,17 +839,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-0f33b899d70e6ecb",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/novosti-mira/narva-prodolzhaet-teryat-dengi-iz-za-zakrytoy-granitsy-1658094/",
-      "title": "Нарва продолжает терять деньги из-за закрытой границы",
-      "published_at": "2026-12-21T09:58:54.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-0f152da9120aea99",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -586,25 +850,14 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-9fb633579d126263",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/obshchestvo/21-dekabrya-gomelchane-vozlozhili-zhivye-tsvety-k-pamyatniku-polkovodtsu-podarivshemu-gorodu-mirnyy--1658164/",
-      "title": "21 декабря гомельчане возложили живые цветы к памятнику полководцу, подарившему городу мирный рассвет",
-      "published_at": "2026-12-21T09:31:00.000Z",
+      "material_id": "mfm-5b639b1fb4a355e4",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/podumajte-vasha-li-eto-emociya-ili-ee-umelo-prinesli-na-blyudechke-vra/218639/",
+      "title": "«Подумайте, ваша ли это эмоция или ее умело принесли на блюдечке враги»",
+      "published_at": "2026-12-21T09:14:17.000Z",
       "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-bdaf18506b786f96",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/chp-i-kriminal/v-rechitse-na-peshekhodnom-perekhode-sbili-muzhchinu-1658152/",
-      "title": "В Речице на пешеходном переходе сбили мужчину",
-      "published_at": "2026-12-21T09:12:52.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -619,25 +872,14 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-9abc4fa9ffcb721f",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/obshchestvo/ne-zabrosit-a-vovlech-na-zasedanii-oblispolkoma-obsudili-itogi-raboty-s-neispolzuemym-imushchestvom-1658156/",
-      "title": "Не забросить, а вовлечь. На заседании облисполкома обсудили итоги работы с неиспользуемым имуществом",
-      "published_at": "2026-12-21T09:00:05.000Z",
+      "material_id": "mfm-26c1e86ce0201157",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/mat-politzaklyuchennogo-obratilas-k-lukashenko-vy-ne-raz-govorili-po-t/218637/",
+      "title": "Мать политзаключенного обратилась к Лукашенко: «Вы не раз говорили по телевизору, что мы не враги украинцам»",
+      "published_at": "2026-12-21T09:05:33.000Z",
       "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-d0446b2f4ce3b7ca",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/obshchestvo/polespechat-kachestva-uznali-kakovo-rukovodit-poligraficheskim-predpriyatiem-1658089/",
-      "title": "ПолесПЕЧАТЬ качества. Узнали, каково руководить полиграфическим предприятием",
-      "published_at": "2026-12-21T08:47:50.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -652,6 +894,28 @@
       "metadata_only": true
     },
     {
+      "material_id": "mfm-d3a4b0507abe8fc8",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/belarusy-chasami-stoyat-v-ocheredyax-v-ocheredyax-na-granice-s-polshej/218635/",
+      "title": "Беларусы часами стоят в очередях на границе с Польшей",
+      "published_at": "2026-12-21T08:33:01.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-c330911ea5a37863",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/ot-nashego-doma-ostalis-tolko-adres-i-klyuchi/218633/",
+      "title": "«От нашего дома остались только адрес и ключи»",
+      "published_at": "2026-12-21T08:25:10.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
       "material_id": "mfm-ec0be08fd65a8771",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -663,25 +927,14 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-9c4df5b6eb3e242c",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/chp-i-kriminal/v-gomele-zaderzhali-pyanogo-voditelya-ekhavshego-na-spushchennykh-kolesakh-1658150/",
-      "title": "В Гомеле задержали пьяного водителя, ехавшего на спущенных колесах",
-      "published_at": "2026-12-21T08:20:02.000Z",
+      "material_id": "mfm-c868ff7b4c53c88d",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/nedarom-narod-smeetsya-chto-na-pokupku-skumbrii-xolodnogo-kopcheniya-n/218631/",
+      "title": "«Недаром народ смеется, что на покупку скумбрии холодного копчения нужно брать кредит»",
+      "published_at": "2026-12-21T08:06:20.000Z",
       "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-06527d101c758a4c",
-      "source_id": "src-gomel-pravda",
-      "source_name": "Gomelskaya Pravda",
-      "source_url": "https://gp.by/novosti/chp-i-kriminal/ustanovleny-obstoyatelstva-troynogo-ubiystva-v-rechitskom-rayone-v-1994-godu-1658153/",
-      "title": "Установлены обстоятельства тройного убийства в Речицком районе в 1994 году",
-      "published_at": "2026-12-21T08:00:20.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gp.by/feed/",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -707,6 +960,17 @@
       "metadata_only": true
     },
     {
+      "material_id": "mfm-6b96c91289d1c891",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/konvejer-repressij-na-sude-nad-semej-latyshevichej-bylo-stolko-lyudej-/218629/",
+      "title": "Конвейер репрессий. На аукционе продают здание школы, где учился Василь Быков. На суде над семьей Латышевичей было столько людей, что все не поместились в зале",
+      "published_at": "2026-12-21T06:45:44.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
       "material_id": "mfm-515456a1e8469b1b",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -718,6 +982,17 @@
       "metadata_only": true
     },
     {
+      "material_id": "mfm-4f015eea44189929",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/udava-melkazyorava-sapraudnaya-prychyna-smerci-mikity-pakul-ne-ustalya/218627/",
+      "title": "Удава Мелказёрава: Сапраўдная прычына смерці Мікіты пакуль не ўсталяваная",
+      "published_at": "2026-12-21T06:17:45.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
       "material_id": "mfm-c4c954b44f44fdd0",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -726,6 +1001,28 @@
       "published_at": "2026-12-21T06:05:59.000Z",
       "feed_scope": "all_news",
       "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-b7ab45196a357ee1",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/mecenat-v-teni-kuznecza-i-poeta/218625/",
+      "title": "Меценат в тени кузнеца и поэта",
+      "published_at": "2026-12-21T05:56:19.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
+      "metadata_only": true
+    },
+    {
+      "material_id": "mfm-de19ca2afadc04bf",
+      "source_id": "src-salidarnasts",
+      "source_name": "Salidarnasts",
+      "source_url": "https://gazetaby.com/post/neprigoden-dlya-perevozok-chto-izvestno-o-poslednix-atakax-na-krymskij/218623/",
+      "title": "«Непригоден для перевозок». Что известно о последних атаках на Крымский мост",
+      "published_at": "2026-12-21T05:54:38.000Z",
+      "feed_scope": "general",
+      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -751,146 +1048,14 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-4e1984978e5def4a",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/volga-i-pavel-sevyaryncy-chakayucz-naradzhennya-dzicyaci/218615/",
-      "title": "Вольга і Павел Севярынцы чакаюць нараджэння дзіцяці",
-      "published_at": "2026-12-20T17:28:27.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-9703501d6f579bc2",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33924525.html",
-      "title": "Зяленскі расчуліўся, калі расказваў пра падоранага яму сабаку",
-      "published_at": "2026-12-20T15:51:37.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-9208ac274e31a5cc",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/chalyj-eto-ne-povedenie-bogatyx-lyudej-vot-v-chem-paradoks/218613/",
-      "title": "Чалый: «Это не поведение богатых людей. Вот в чем парадокс»",
-      "published_at": "2026-12-20T15:31:03.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-c547cf27fb1526fa",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33924518.html",
-      "title": "Напярэдадні сьвятаў беларусы гадзінамі чакаюць на мяжы, каб вярнуцца дадому. Найдаўжэй — у Берасьці",
-      "published_at": "2026-12-20T15:15:19.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-e926d9a463670ed4",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33924512.html",
-      "title": "Лукашэнка пахваліў супрацоўнікаў КДБ за «выдатны інтэлект»",
-      "published_at": "2026-12-20T14:49:34.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-037f95a7d9c42479",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33924510.html",
-      "title": "Украіна заявіла пра разбурэньне чыгуначнай часткі Крымскага мосту. Рух празь яго спынены",
-      "published_at": "2026-12-20T14:40:36.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-c7c3a1594ba8e368",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/banki-vody-v-germanii-depozit-na-sluchaj-zasuxi/218611/",
-      "title": "Банки воды в Германии – депозит на случай засухи",
-      "published_at": "2026-12-20T14:05:47.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-bae31657f9e29a2a",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/vojna-20-dekabrya-po-krymskomu-mostu-ostanovleno-dvizhenie-poezdov-ata/218587/",
-      "title": "Война, 20 декабря. Россия продолжает терроризировать Запорожье. «Единственное место для Крымского моста – на дне Черного моря»",
-      "published_at": "2026-12-20T14:00:10.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-983bea49e041f4d7",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/dnevnik-vojny-glava-335-gorod-geroj-zaporozhe-i-prosto-zhenshhina-dlya/218609/",
-      "title": "Дневник войны, глава 335. Город-герой Запорожье. И просто женщина, для которой нет преград",
-      "published_at": "2026-12-20T13:41:14.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-2fcd1d944196e434",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/nevzorov-istoriya-bitkom-nabita-primerami-togo-chto-doveryat-rossii-ne/218607/",
-      "title": "Невзоров: «История битком набита примерами того, что доверять России нельзя никогда и ни при каких условиях»",
-      "published_at": "2026-12-20T12:30:58.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-3e0f6b58ca30a195",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
       "source_url": "https://www.svaboda.org/a/33924478.html",
       "title": "Сэрбія прыцягне міжнародных экспэртаў да расьсьледаваньня выбухаў на заводзе. NYT піша пра магчымы сьлед ГРУ",
       "published_at": "2026-12-20T12:18:40.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-d08f1ad3e4cb5838",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/pod-zavalami-volodarki-obnaruzheny-tela-dvux-muzhchin-molniya/218605/",
-      "title": "Под завалами «Володарки» обнаружены тела двух мужчин (обновлено)",
-      "published_at": "2026-12-20T11:59:49.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-682dddfe65c3b692",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/neuzheli-luchshe-otpravit-shkolnika-domoj-chem-dat-otuchitsya-odin-den/218603/",
-      "title": "«Неужели лучше отправить школьника домой, чем дать отучиться один день в «неправильных» штанах?»",
-      "published_at": "2026-12-20T11:43:43.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
+      "feed_scope": "incidents",
+      "endpoint_url": "https://www.svaboda.org/api/zopppil-vomx-tpepj_pm",
       "metadata_only": true
     },
     {
@@ -900,41 +1065,8 @@
       "source_url": "https://www.svaboda.org/a/33924467.html",
       "title": "Пад заваламі «Валадаркі» ў Менску знайшлі целы двух мужчынаў",
       "published_at": "2026-12-20T11:41:42.000Z",
-      "feed_scope": "all_news",
-      "endpoint_url": "https://www.svaboda.org/api/zyvqp_l-vomx-tpetqppv",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-f53def4f3b697d1a",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/blizkij-k-lukashenko-biznesmen-snova-stal-pochetnym-konsulom/218601/",
-      "title": "Близкий к Лукашенко бизнесмен снова стал почетным консулом",
-      "published_at": "2026-12-20T09:28:28.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-67b1f4728a95a6cf",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/gostv-vzyalos-zashhishhat-semyu-shkolnika-uchastnika-incidenta-s-uchit/218599/",
-      "title": "ГосТВ взялось защищать семью школьника — участника инцидента с учительницей в Березино",
-      "published_at": "2026-12-20T09:21:42.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-36d9d5a01d65b55e",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/dlya-mirnyx-zhitelej-zhizn-prevratilas-v-ezhednevnoe-safari-na-vyzhiva/218597/",
-      "title": "«Для мирных жителей жизнь превратилась в ежедневное «сафари» на выживание»",
-      "published_at": "2026-12-20T09:13:14.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
+      "feed_scope": "incidents",
+      "endpoint_url": "https://www.svaboda.org/api/zopppil-vomx-tpepj_pm",
       "metadata_only": true
     },
     {
@@ -960,83 +1092,6 @@
       "metadata_only": true
     },
     {
-      "material_id": "mfm-08f37ff7ae992252",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/senatory-znali-chto-prosto-tak-narodnuyu-lyubov-ne-pokupayut-chto-ot-p/218595/",
-      "title": "«Сенаторы знали, что просто так народную любовь не покупают. Что от популизма до тирании — один шаг»",
-      "published_at": "2026-12-20T07:42:03.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-7f039d392d96d6f8",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/konvejer-repressij-kriptoinvestora-osudili-za-politiku-poxozhe-za-prou/218593/",
-      "title": "Конвейер репрессий. Криптоинвестора осудили за политику — похоже, за проукраинские комментарии. СК завел заочное уголовное дело на Алексея Каплича",
-      "published_at": "2026-12-20T07:28:29.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-aa5b48693c2a1f5c",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/zaveduyushhaya-otdeleniem-bolnicy-v-gomele-uxodila-s-raboty-poranshe-z/218591/",
-      "title": "Заведующая отделением больницы в Гомеле уходила с работы пораньше. За нее работали подчиненные",
-      "published_at": "2026-12-20T06:36:28.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-c2f8e1285f7e14ee",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/v-estonii-ogranichili-pokupku-nedvizhimosti-rossiyanami-i-belarusami/218589/",
-      "title": "В Эстонии ограничили покупку недвижимости россиянами и беларусами",
-      "published_at": "2026-12-20T06:21:21.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-a15e8216bd893783",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/vlasti-belarusi-s-obyavleniem-goda-zhenshhiny-popali-v-desyatku-no-vry/218585/",
-      "title": "Власти Беларуси с объявлением Года женщины попали в десятку. Но вряд ли они этому рады",
-      "published_at": "2026-12-20T05:46:40.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-cacfa6523ad7e441",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/glavnoe-pravilo-zimnej-kormushki-nikakogo-fasfuda/218583/",
-      "title": "Главное правило зимней кормушки: никакого фастфуда",
-      "published_at": "2026-12-20T05:36:17.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-b254ffd9e22c2d5f",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/yae-dom-zausyody-byu-pouny-lyudzej/218581/",
-      "title": "«Яе дом заўсёды быў поўны людзей»",
-      "published_at": "2026-12-19T19:27:08.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
       "material_id": "mfm-c2f23a6bf7582748",
       "source_id": "src-radio-svaboda",
       "source_name": "Radio Svaboda",
@@ -1045,28 +1100,6 @@
       "published_at": "2026-12-19T18:14:41.000Z",
       "feed_scope": "political_prisoners",
       "endpoint_url": "https://www.svaboda.org/api/zomvmql-vomx-tpep-umq",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-c9179315c1dedf6a",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/valetov-strashno-to-chto-u-nix-sotni-tysyach-zritelej-dlya-kotoryx-gib/218579/",
-      "title": "Валетов: «Страшно то, что у пилотов-блогеров сотни тысяч зрителей, для которых гибель людей стала развлечением»",
-      "published_at": "2026-12-19T18:06:46.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-12ca2c491f254689",
-      "source_id": "src-salidarnasts",
-      "source_name": "Salidarnasts",
-      "source_url": "https://gazetaby.com/post/spasateli-prodolzhayut-iskat-lyudej-pod-zavalami-volodarki/218577/",
-      "title": "Спасатели продолжают искать людей под завалами Володарки",
-      "published_at": "2026-12-19T17:41:44.000Z",
-      "feed_scope": "general",
-      "endpoint_url": "https://gazetaby.com/rss/",
       "metadata_only": true
     },
     {
@@ -1111,39 +1144,6 @@
       "published_at": "2026-12-18T19:56:02.000Z",
       "feed_scope": "political_prisoners",
       "endpoint_url": "https://www.svaboda.org/api/zomvmql-vomx-tpep-umq",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-3aaa049c32024cb7",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33923627.html",
-      "title": "Дырэктара Dana Mall асудзілі за скінуты з даху сьнег, які траўмаваў школьніцу",
-      "published_at": "2026-12-18T15:27:27.000Z",
-      "feed_scope": "incidents",
-      "endpoint_url": "https://www.svaboda.org/api/zopppil-vomx-tpepj_pm",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-b70056912593290e",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/33923472.html",
-      "title": "У Вільні скончыла жыцьцё самагубствам былая палітзьняволеная Алена Маўшук. Вось што яна казала Свабодзе ўлетку",
-      "published_at": "2026-12-18T12:43:19.000Z",
-      "feed_scope": "political_prisoners",
-      "endpoint_url": "https://www.svaboda.org/api/zomvmql-vomx-tpep-umq",
-      "metadata_only": true
-    },
-    {
-      "material_id": "mfm-60ec7ee7b3e217c1",
-      "source_id": "src-radio-svaboda",
-      "source_name": "Radio Svaboda",
-      "source_url": "https://www.svaboda.org/a/news-zaporizhzhya-khortytsya-pozhezha-tserkva-pokrovy/33923425.html",
-      "title": "На востраве Хорціца загарэлася ўнікальная казацкая царква. ФОТА",
-      "published_at": "2026-12-18T11:47:45.000Z",
-      "feed_scope": "incidents",
-      "endpoint_url": "https://www.svaboda.org/api/zopppil-vomx-tpepj_pm",
       "metadata_only": true
     }
   ]
